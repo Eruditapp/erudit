@@ -18,10 +18,12 @@
   section { background: var(--card); border-radius: 22px; padding: 20px 22px; margin: 14px 0; }
   h2 { font-size: 19px; margin: 0 0 8px; }
   p, li { margin: 6px 0; }
-  ul { padding-left: 20px; margin: 6px 0; }
+  ul, ol { padding-left: 22px; margin: 6px 0; }
   a { color: inherit; font-weight: 600; }
   .summary { border: 2px solid var(--accent); }
   .langs { float: right; font-size: 14px; } .langs a { margin-left: 10px; font-weight: 500; } .langs a.on { font-weight: 700; text-decoration: none; }
+  footer { margin-top: 28px; font-size: 14px; color: var(--soft); text-align: center; }
+  footer a { font-weight: 500; }
 </style>
 </head>
 <body>
@@ -29,44 +31,57 @@
   <nav class="langs"><a href="https://eruditapp.github.io/erudit/" class="">FR</a> <a href="https://eruditapp.github.io/erudit/en/" class="">EN</a> <a href="https://eruditapp.github.io/erudit/es/" class="on">ES</a></nav>
   <span class="tag">SAPIOMO</span>
   <h1>Política de privacidad</h1>
-  <p class="date">Última actualización: 23 de noviembre de 2026</p>
+  <p class="date">Última actualización: 26 de diciembre de 2026</p>
 
   <section class="summary">
     <h2>En resumen</h2>
-    <p>Sapiomo no recopila ningún dato personal. Sin cuenta de Sapiomo, sin publicidad, sin seguimiento, sin herramientas de estadísticas. Todo lo que haces en la app se queda en tu teléfono. La única excepción: si usas las clasificaciones, tu puntuación del quiz del día se envía al servicio de juegos de tu teléfono (ver punto 2).</p>
+    <p>Sapiomo no tiene publicidad, ni seguimiento, ni herramientas de estadísticas. Desde la versión 1.7, se crea automáticamente una cuenta de juego para las clasificaciones, los amigos y los duelos: contiene tu nombre de usuario, tu código de amigo y tus puntuaciones, pero no tu nombre, tu edad ni tu correo electrónico. Puedes eliminarla en cualquier momento desde la app.</p>
   </section>
   <section>
-    <h2>1. Lo que se guarda en tu teléfono</h2>
-    <p>Para funcionar, la app guarda algunos datos solo en tu dispositivo:</p><ul><li>tus intereses (Historia, Arte, Entretenimiento, Ciencia);</li><li>tus favoritos y las fichas que has abierto;</li><li>los días en que abriste la app (para tu racha) y tus puntuaciones en los quiz;</li><li>la configuración de tus recordatorios (activados o no, hora elegida).</li></ul><p>Estos datos nunca se envían al editor de la app ni a nadie. Se borran si eliminas la app.</p>
+    <h2>1. Lo que se queda en tu teléfono</h2>
+    <p>La app guarda en tu dispositivo: tus intereses, tus favoritos y las fichas leídas, tu racha, el historial de tus quiz, tus insignias y disfraces, tu balance de duelos y tus ajustes de recordatorios. Esta información no se envía al editor y se borra si eliminas la app.</p><p>En iPhone, se guarda una copia de este progreso en tu iCloud si iCloud está activado. Solo tú puedes verla: el editor no tiene acceso.</p>
   </section>
   <section>
-    <h2>2. Clasificaciones del quiz del día</h2>
-    <p>Las clasificaciones usan Game Center, el servicio de juegos de Apple. Si has iniciado sesión en Game Center, tu apodo y tus puntuaciones del quiz del día se envían a Apple para mostrar las clasificaciones, y son visibles para otros jugadores. Apple gestiona estos datos según su <a href="https://www.apple.com/es/legal/privacy/">política de privacidad</a>. El editor de la app no recibe ninguna otra información. Si no has iniciado sesión en Game Center, no se envía nada.</p>
+    <h2>2. Tu cuenta de juego (clasificaciones, amigos, duelos)</h2>
+    <p>Al abrir la app por primera vez, se crea una cuenta anónima en nuestros servidores (Google Firebase). Contiene:</p><ul><li>un identificador aleatorio, sin relación con tu identidad;</li><li>tu nombre de usuario y tu código de amigo, visibles para los demás jugadores;</li><li>tu total de puntos y tus puntuaciones en el quiz del día (fecha y puntos), visibles en las clasificaciones;</li><li>tu lista de amigos y los jugadores que has bloqueado;</li><li>tus duelos: preguntas sorteadas, puntos por ronda y nombres de usuario, visibles para los dos jugadores;</li><li>el idioma de la app y el tipo de teléfono (iPhone o Android), para enviarte las notificaciones en tu idioma;</li><li>las denuncias que envías (nombre de usuario denunciado y motivo).</li></ul><p>Estos datos solo sirven para el juego. Nunca se venden ni se usan para publicidad.</p>
   </section>
   <section>
-    <h2>3. Imágenes y enlaces a Wikipedia</h2>
-    <p>Algunas imágenes pueden descargarse de Wikipedia y Wikimedia Commons. Como con cualquier sitio web, estos servidores reciben entonces la solicitud y la dirección IP de tu dispositivo. No se añade ninguna información sobre ti a estas solicitudes. Estos intercambios están sujetos a la <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy/es">política de privacidad de la Fundación Wikimedia</a>.</p><p>El botón «Saber más» abre el artículo de Wikipedia en tu navegador, que aplica sus propias normas.</p>
+    <h2>3. Guardar tu cuenta con Apple o Google (opcional)</h2>
+    <p>Para recuperar tu cuenta en otro teléfono, puedes guardarla con Apple (iPhone) o Google (Android). Firebase recibe entonces un identificador de tu cuenta de Apple o Google y, a veces, tu correo electrónico (Apple puede ocultarlo). Solo sirve para recuperar tu cuenta: no se muestra a otros jugadores ni se usa para escribirte.</p>
   </section>
   <section>
     <h2>4. Notificaciones</h2>
-    <p>Los recordatorios (el momento del día, el quiz del día, los quiz de fichas) son notificaciones locales, programadas directamente en tu teléfono. No se usa ningún servidor ni se recopila ningún identificador. Puedes desactivarlos en cualquier momento en la app o en los ajustes de tu teléfono.</p>
+    <p>Los recordatorios (el momento del día, el quiz del día) se programan en tu teléfono, sin servidor.</p><p>Las notificaciones del juego (nuevo amigo, te toca, invitación a un duelo) pasan por Apple (iPhone) o Google (Android). Para ello, se guarda con tu cuenta un token técnico propio de tu teléfono. Puedes desactivarlas en los ajustes del teléfono.</p>
   </section>
   <section>
-    <h2>5. Widgets</h2>
-    <p>Los widgets leen los mismos datos que la app, solo en tu teléfono.</p>
+    <h2>5. Alojamiento y proveedores</h2>
+    <p>La cuenta de juego está alojada en Google Firebase: la base de datos y las funciones del servidor están en Europa (región de París). La identificación y las notificaciones usan servicios mundiales de Google y Apple, que pueden tratar datos fuera de la Unión Europea con las garantías previstas por estas empresas. Consulta la <a href="https://firebase.google.com/support/privacy">información de privacidad de Firebase</a> y la <a href="https://www.apple.com/es/legal/privacy/">política de privacidad de Apple</a>.</p>
   </section>
   <section>
-    <h2>6. Niños</h2>
-    <p>Sapiomo no recopila ningún dato, tampoco de niños.</p>
+    <h2>6. Vídeos, imágenes y enlaces</h2>
+    <p>Los vídeos de la pestaña Vídeos se cargan desde GitHub Pages (eruditapp.github.io): como en cualquier web, este servidor recibe la dirección IP de tu teléfono. Las imágenes de las fichas y de los duelos están dentro de la app. El botón «Saber más» abre Wikipedia en tu navegador, que aplica sus propias normas.</p>
   </section>
   <section>
-    <h2>7. Cambios</h2>
+    <h2>7. Conservación y eliminación</h2>
+    <p>Los datos de la cuenta se guardan mientras exista la cuenta. Para borrarlo todo: <b>Cuenta › rueda dentada › Eliminar mi cuenta</b>. El nombre de usuario, el código de amigo, los amigos, las puntuaciones y los duelos se borran del servidor al momento; tu progreso en el teléfono se conserva.</p><p>Sin la app, sigue la página <a href="https://eruditapp.github.io/erudit/suppression/#es">Eliminar mi cuenta</a>. Las denuncias pueden conservarse el tiempo necesario para la moderación.</p>
+  </section>
+  <section>
+    <h2>8. Tus derechos</h2>
+    <p>Puedes pedir el acceso a tus datos, su corrección o su eliminación escribiendo a <a href="mailto:erudit.application@gmail.com">erudit.application@gmail.com</a>, con tu nombre de usuario y tu código de amigo. También puedes presentar una reclamación ante tu autoridad de protección de datos (en España, la <a href="https://www.aepd.es/">AEPD</a>).</p>
+  </section>
+  <section>
+    <h2>9. Niños</h2>
+    <p>Sapiomo no pide nombre, edad ni correo electrónico. Los nombres de usuario se filtran automáticamente y cada jugador puede denunciar o bloquear a otro. Consejo: no uses tu nombre real completo como nombre de usuario.</p>
+  </section>
+  <section>
+    <h2>10. Cambios</h2>
     <p>Si esta política cambia, la nueva versión se publicará en esta página con su fecha de actualización.</p>
   </section>
   <section>
-    <h2>8. Contacto</h2>
+    <h2>11. Contacto</h2>
     <p>¿Alguna pregunta? Escribe a <a href="mailto:erudit.application@gmail.com">erudit.application@gmail.com</a>.</p>
   </section>
+  <footer><a href="https://eruditapp.github.io/erudit/es/">Privacidad</a> · <a href="https://eruditapp.github.io/erudit/es/condiciones/">Condiciones de uso</a> · <a href="https://eruditapp.github.io/erudit/suppression/#es">Eliminar mi cuenta</a> · <a href="https://eruditapp.github.io/erudit/app/?stay">Descargar Sapiomo</a></footer>
 </main>
 </body>
 </html>
